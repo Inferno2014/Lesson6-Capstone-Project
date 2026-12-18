@@ -1,0 +1,19 @@
+The dataset 'mpg' contains the following columns:
+
+1) mpg: Continuous variable representing miles per gallon of fuel consumption.
+
+2) cylinders: Multi-valued discrete variable indicating the number of engine cylinders.
+
+3) displacement: Continuous variable representing the engine displacement.
+
+4) horsepower: Continuous variable representing the engine horsepower.
+
+5) weight: Continuous variable representing the car's weight.
+
+6) acceleration: Continuous variable representing the acceleration of the car.
+
+7) model year: Multi-valued discrete variable representing the model year of the car.
+
+8) origin: Multi-valued discrete variable representing the origin of the car.
+
+9) car name: Unique string identifier for each car instance.
